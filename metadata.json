@@ -1,0 +1,6 @@
+{
+  "name": "Game Turbo",
+  "description": "A futuristic dark-themed gaming dashboard to boost performance, manage your library, and optimize system stats dynamically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
